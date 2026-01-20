@@ -1,0 +1,5 @@
+{
+  "name": "Supabase Speed Guessing Game",
+  "description": "A high-stakes number guessing game (1-100) with a global leaderboard powered by Supabase. Compete for the fewest attempts and the fastest time.",
+  "requestFramePermissions": []
+}
